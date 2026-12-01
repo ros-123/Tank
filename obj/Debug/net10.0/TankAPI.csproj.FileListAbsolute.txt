@@ -1,0 +1,8 @@
+D:\.net program\TankAPI\obj\Debug\net10.0\TankAPI.csproj.AssemblyReference.cache
+D:\.net program\TankAPI\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\.net program\TankAPI\obj\Debug\net10.0\TankAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net program\TankAPI\obj\Debug\net10.0\TankAPI.AssemblyInfoInputs.cache
+D:\.net program\TankAPI\obj\Debug\net10.0\TankAPI.AssemblyInfo.cs
+D:\.net program\TankAPI\obj\Debug\net10.0\TankAPI.csproj.CoreCompileInputs.cache
+D:\.net program\TankAPI\obj\Debug\net10.0\TankAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\.net program\TankAPI\obj\Debug\net10.0\TankAPI.MvcApplicationPartsAssemblyInfo.cache
