@@ -1,0 +1,46 @@
+
+name: DotNet Basic Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Checkout source code
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      # Install .NET 8 SDK
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      # Restore NuGet packages
+      - name: Restore Dependencies
+        run: dotnet restore
+
+      # Build application
+      - name: Build Application
+        run: dotnet build --no-restore --configuration Release
+
+      # Publish application
+      - name: Publish Application
+        run: dotnet publish --no-build --configuration Release -o ./publish
+
+      # Upload published files
+      - name: Upload Build Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: DotNet-WebAPI-Artifacts
+          path: ./publish/
+          retention-days: 7
